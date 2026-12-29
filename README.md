@@ -15,8 +15,9 @@
 </div>
 
 > [!NOTE]
-> **Special thanks** to Eason Zhong for testing and feedback.
+> **Special Thanks to**
 >
+> - **Testing and feedback** — Eason Zhong
 > - **Video processing** — Likely7 ([Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)), Daniil Sokolyuk ([video2dlssnr](https://github.com/DaniilSokolyuk/video2dlssnr/tree/v1.4.1)), gdd00 / LumeCraft Labs ([NGU-ce](https://github.com/LumeCraft-Labs/NGU-ce))
 > - **Rendering and frame generation** — ShortFuse and RankFTW (DLSS NR), Xchen991 ([RTX30-Broadcast-FrameGen](https://github.com/Xchen991/RTX30-Broadcast-FrameGen))
 > - **Codecs and optical flow** — FFmpeg, VideoLAN, OpenCV, [DIS and DeepFlow researchers](THIRD_PARTY_NOTICES.md#special-thanks)

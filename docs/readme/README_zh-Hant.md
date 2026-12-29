@@ -15,8 +15,9 @@
 </div>
 
 > [!NOTE]
-> **特別感謝** Eason Zhong 協助測試並提供回饋。
+> **特別感謝**
 >
+> - **測試與回饋** — Eason Zhong
 > - **影片處理** — Likely7（[Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)）、Daniil Sokolyuk（[video2dlssnr](https://github.com/DaniilSokolyuk/video2dlssnr/tree/v1.4.1)）、gdd00 / LumeCraft Labs（[NGU-ce](https://github.com/LumeCraft-Labs/NGU-ce)）
 > - **神經渲染與補幀** — ShortFuse 與 RankFTW（DLSS NR）、Xchen991（[RTX30-Broadcast-FrameGen](https://github.com/Xchen991/RTX30-Broadcast-FrameGen)）
 > - **編解碼與光流** — FFmpeg、VideoLAN、OpenCV，以及 [DIS 與 DeepFlow 的研究團隊](../../THIRD_PARTY_NOTICES.md#special-thanks)
