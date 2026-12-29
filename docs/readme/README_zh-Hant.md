@@ -2,12 +2,12 @@
 
 <img src="../icon.png" alt="Halcyon-Vision 圖示" width="120" height="120">
 
-# Halcyon-Vision
+# Halcyon Vision
 
 **在 Windows 上播放本機影片，預覽及錄製 HDMI 輸入畫面或 PS4、PS5 串流。**
 
 [![版本 – v1.0.0](https://img.shields.io/badge/version-v1.0.0-4146c4?style=for-the-badge&labelColor=313f53)](https://github.com/BossKnew/Halcyon-Vision/releases/tag/v1.0.0)
-[![平台 – Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
+[![平台 – Windows 10 或 11（x64）](https://img.shields.io/badge/platform-Windows%2010%20or%2011%20%28x64%29-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
 [![授權條款 – MIT](https://img.shields.io/badge/license-MIT-ff51a6?style=for-the-badge&labelColor=313f53)](../../LICENSE)
 
 [English](../../README.md) | [简体中文](README_zh-Hans.md) | **[繁體中文](README_zh-Hant.md)**
@@ -44,7 +44,7 @@
 
 ## 💻 系統需求
 
-- Windows 11（64 位元）及支援 Direct3D 12 的顯示卡。Halcyon MEMC 需要 Shader Model 6.2。
+- Windows 10 或 11（x64）及支援 Direct3D 12 的顯示卡。Halcyon MEMC 需要 Shader Model 6.2。
 - 擷取 HDMI 訊號需要擷取卡。使用 PS 串流時，電腦和主機須連上同一個區域網路，PS4 或 PS5 須已開機並啟用遙控遊玩。
 - 可用的畫質功能取決於所選的顯示卡、驅動程式和執行階段元件。螢幕更新率也會限制每秒能顯示的影格數。
 

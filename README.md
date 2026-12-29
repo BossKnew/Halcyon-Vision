@@ -2,12 +2,12 @@
 
 <img src="docs/icon.png" alt="Halcyon-Vision icon" width="120" height="120">
 
-# Halcyon-Vision
+# Halcyon Vision
 
 **Play local videos and record live video from an HDMI capture card, PS4, or PS5 on Windows.**
 
 [![Version – v1.0.0](https://img.shields.io/badge/version-v1.0.0-4146c4?style=for-the-badge&labelColor=313f53)](https://github.com/BossKnew/Halcyon-Vision/releases/tag/v1.0.0)
-[![Platform – Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
+[![Platform – Windows 10 or 11 (x64)](https://img.shields.io/badge/platform-Windows%2010%20or%2011%20%28x64%29-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
 [![License – MIT](https://img.shields.io/badge/license-MIT-ff51a6?style=for-the-badge&labelColor=313f53)](LICENSE)
 
 **[English](README.md)** | [简体中文](docs/readme/README_zh-Hans.md) | [繁體中文](docs/readme/README_zh-Hant.md)
@@ -44,7 +44,7 @@
 
 ## 💻 System requirements
 
-- Windows 11 (x64) and a Direct3D 12 GPU. Halcyon MEMC requires Shader Model 6.2.
+- Windows 10 or 11 (x64) and a Direct3D 12 GPU. Halcyon MEMC requires Shader Model 6.2.
 - To capture HDMI, connect a capture card. To stream from a console, turn on your PS4 or PS5, enable Remote Play, and connect it to the same network as your PC.
 - GPU features depend on the selected adapter, driver, and installed runtime libraries. The display’s refresh rate limits how many frames you can see.
 
