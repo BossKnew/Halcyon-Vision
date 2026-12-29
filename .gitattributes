@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.ico binary
+*.png binary
+# Unified diff context lines preserve upstream indentation and blank lines.
+*.patch text eol=lf -whitespace

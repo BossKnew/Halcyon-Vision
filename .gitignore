@@ -1,0 +1,25 @@
+# Build outputs and local dependencies
+/target/
+/dist/
+/sdk/
+/vendor/
+/.toolchain/
+
+# Portable player data
+/data/
+/runtime/
+/recordings/
+/weights/
+*.log
+*.exe
+*.dll
+*.zip
+*.pdb
+*.obj
+
+# Local tools
+/.vs/
+/.venv/
+__pycache__/
+Thumbs.db
+desktop.ini
