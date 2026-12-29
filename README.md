@@ -32,7 +32,7 @@
 
 ## ✨ Highlights
 
-- **PlayStation Stream** brings PS4 or PS5 gameplay to your PC over your home network. Switch to an **HDMI capture card** or a **local video** at any time.
+- Switch between a **local video**, an **HDMI capture card**, and **PlayStation Stream** at any time.
 - Smooth out motion with **Halcyon MEMC** at 2× or **NVIDIA VFG** and **Intel XeSS-FG** at up to 4× on supported hardware.
 - Protect crosshairs and subtitles during frame generation. Use the **HUD** controls to reduce ghosting and flicker in fine details.
 - **Auto White Balance** can soften strong yellow or blue tints from stylized game filters for more natural colors and more comfortable viewing.
