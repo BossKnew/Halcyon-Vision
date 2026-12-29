@@ -14,6 +14,14 @@
 
 </div>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/halcyon-poster.jpg">
+    <source type="image/avif" srcset="docs/media/halcyon-compare-6s.avif">
+    <img src="docs/media/halcyon-compare-6s.webp" width="736" alt="Day and night gameplay. The left side shows the original 30 FPS capture. The right side shows Halcyon Vision at 60 FPS with neural rendering.">
+  </picture>
+</p>
+
 > [!NOTE]
 > **SPECIAL THANKS**
 >
@@ -24,10 +32,11 @@
 
 ## ✨ Highlights
 
-- Switch between a **local video**, an **HDMI capture card**, and a **PlayStation** on your home network.
+- **PlayStation Stream** brings PS4 or PS5 gameplay to your PC over your home network. Switch to an **HDMI capture card** or a **local video** at any time.
 - Smooth out motion with **Halcyon MEMC** at 2× or **NVIDIA VFG** and **Intel XeSS-FG** at up to 4× on supported hardware.
 - Protect crosshairs and subtitles during frame generation. Use the **HUD** controls to reduce ghosting and flicker in fine details.
-- Play HDR video and adjust white balance. Upscale SDR sources with **RTX Video Super Resolution**, **AMD FSR 1**, or **NVIDIA Image Scaling**.
+- **Auto White Balance** can soften strong yellow or blue tints from stylized game filters for more natural colors and more comfortable viewing.
+- Play HDR video. Upscale SDR sources with **RTX Video Super Resolution**, **AMD FSR 1**, or **NVIDIA Image Scaling**.
 - On supported RTX GPUs, use **NR → Enable Neural Rendering** to adjust detail and tone. Turn on **Flow → Show Optical Flow** to see how objects move between frames.
 - Record live video with game audio and the in-game HUD. Halcyon’s controls and performance counters stay out of the recording.
 

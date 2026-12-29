@@ -14,6 +14,14 @@
 
 </div>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="../media/halcyon-poster.jpg">
+    <source type="image/avif" srcset="../media/halcyon-compare-6s.avif">
+    <img src="../media/halcyon-compare-6s.webp" width="736" alt="日夜遊戲實錄對比。左側為 30 FPS 原始畫面，右側為開啟神經渲染的 Halcyon Vision 60 FPS 畫面。">
+  </picture>
+</p>
+
 > [!NOTE]
 > **特別感謝**
 >
@@ -24,10 +32,11 @@
 
 ## ✨ 主要功能
 
-- 隨時切換**本機影片**、**HDMI 擷取卡**和區域網路內的 **PlayStation** 主機。
+- 透過 **PlayStation 串流**，在電腦上觀看同一區域網路內 PS4 或 PS5 的遊戲畫面，也可隨時切換至 **HDMI 擷取卡**或**本機影片**。
 - 使用 **Halcyon MEMC** 進行 2 倍補幀。硬體支援時，也能選用 **NVIDIA VFG** 或 **Intel XeSS-FG**，最高可達 4 倍補幀。
 - 在 **HUD** 面板開啟準星保護與字幕防殘影，減少補幀時的殘影和細部紋理閃爍。
-- 播放 HDR 影片並調整白平衡。若片源為 SDR，可使用 **RTX 影片超解析度**、**AMD FSR 1** 或 **NVIDIA 影像縮放（NIS）** 提升解析度。
+- 當遊戲的風格化濾鏡讓畫面偏黃或偏藍時，開啟**自動白平衡**可減輕色偏，讓畫面看起來更自然、更舒適。
+- 播放 HDR 影片。若片源為 SDR，可使用 **RTX 影片超解析度**、**AMD FSR 1** 或 **NVIDIA 影像縮放（NIS）** 提升解析度。
 - 使用支援的 RTX 顯示卡時，可在「神經渲染 → 啟用神經渲染」調整畫面細節和色調。開啟「光流 → 顯示光流」，即可查看物體在相鄰影格間的移動方向。
 - 錄製擷取卡或主機串流的畫面時，會保留遊戲音效和遊戲內的 HUD。Halcyon 的操作介面和效能數據不會出現在錄影檔中。
 
