@@ -15,7 +15,7 @@
 </div>
 
 > [!NOTE]
-> **Special Thanks to**
+> **SPECIAL THANKS**
 >
 > - **Testing and feedback** — Eason Zhong
 > - **Video processing** — Likely7 ([Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)), Daniil Sokolyuk ([video2dlssnr](https://github.com/DaniilSokolyuk/video2dlssnr/tree/v1.4.1)), gdd00 / LumeCraft Labs ([NGU-ce](https://github.com/LumeCraft-Labs/NGU-ce))
