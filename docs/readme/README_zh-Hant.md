@@ -6,7 +6,7 @@
 
 **在 Windows 上播放本機影片，預覽及錄製 HDMI 輸入畫面或 PS4、PS5 串流。**
 
-[![版本 – 0.9.28](https://img.shields.io/badge/version-v0.9.28-0041cc?style=for-the-badge&labelColor=313f53)](#build)
+[![版本 – v1.0.0](https://img.shields.io/badge/version-v1.0.0-4146c4?style=for-the-badge&labelColor=313f53)](https://github.com/BossKnew/Halcyon-Vision/releases/tag/v1.0.0)
 [![平台 – Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
 [![授權條款 – MIT](https://img.shields.io/badge/license-MIT-ff51a6?style=for-the-badge&labelColor=313f53)](../../LICENSE)
 

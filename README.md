@@ -6,7 +6,7 @@
 
 **Play local videos and record live video from an HDMI capture card, PS4, or PS5 on Windows.**
 
-[![Version – 0.9.28](https://img.shields.io/badge/version-v0.9.28-0041cc?style=for-the-badge&labelColor=313f53)](#build)
+[![Version – v1.0.0](https://img.shields.io/badge/version-v1.0.0-4146c4?style=for-the-badge&labelColor=313f53)](https://github.com/BossKnew/Halcyon-Vision/releases/tag/v1.0.0)
 [![Platform – Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
 [![License – MIT](https://img.shields.io/badge/license-MIT-ff51a6?style=for-the-badge&labelColor=313f53)](LICENSE)
 

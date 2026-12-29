@@ -1,6 +1,6 @@
 [package]
 name = "halcyon-vision"
-version = "0.9.28"
+version = "1.0.0"
 edition = "2024"
 publish = false
 description = "Windows video player for local files, capture cards, and PlayStation LAN streams"
