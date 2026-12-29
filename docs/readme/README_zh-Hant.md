@@ -6,16 +6,20 @@
 
 **在 Windows 上播放本機影片，預覽及錄製 HDMI 輸入畫面或 PS4、PS5 串流。**
 
-[![版本 – 0.9.28](https://img.shields.io/badge/version-v0.9.28-4de7ca?style=for-the-badge&labelColor=313f53)](#build)
-[![平台 – Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-8cc8eb?style=for-the-badge&labelColor=313f53)](#requirements)
-[![授權條款 – MIT](https://img.shields.io/badge/license-MIT-fa99eb?style=for-the-badge&labelColor=313f53)](../../LICENSE)
+[![版本 – 0.9.28](https://img.shields.io/badge/version-v0.9.28-0041cc?style=for-the-badge&labelColor=313f53)](#build)
+[![平台 – Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
+[![授權條款 – MIT](https://img.shields.io/badge/license-MIT-ff51a6?style=for-the-badge&labelColor=313f53)](../../LICENSE)
 
 [English](../../README.md) | [简体中文](README_zh-Hans.md) | **[繁體中文](README_zh-Hant.md)**
 
 </div>
 
 > [!NOTE]
-> **特別感謝** Eason Zhong 協助測試並提供意見，也感謝 [Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) 的開發者 Likely7。
+> **特別感謝** Eason Zhong 協助測試並提供回饋。
+>
+> - **影片處理** — Likely7（[Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)）、Daniil Sokolyuk（[video2dlssnr](https://github.com/DaniilSokolyuk/video2dlssnr/tree/v1.4.1)）、gdd00 / LumeCraft Labs（[NGU-ce](https://github.com/LumeCraft-Labs/NGU-ce)）
+> - **神經渲染與補幀** — ShortFuse 與 RankFTW（DLSS NR）、Xchen991（[RTX30-Broadcast-FrameGen](https://github.com/Xchen991/RTX30-Broadcast-FrameGen)）
+> - **編解碼與光流** — FFmpeg、VideoLAN、OpenCV，以及 [DIS 與 DeepFlow 的研究團隊](../../THIRD_PARTY_NOTICES.md#special-thanks)
 
 ## ✨ 主要功能
 

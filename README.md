@@ -6,16 +6,20 @@
 
 **Play local videos and record live video from an HDMI capture card, PS4, or PS5 on Windows.**
 
-[![Version – 0.9.28](https://img.shields.io/badge/version-v0.9.28-4de7ca?style=for-the-badge&labelColor=313f53)](#build)
-[![Platform – Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-8cc8eb?style=for-the-badge&labelColor=313f53)](#requirements)
-[![License – MIT](https://img.shields.io/badge/license-MIT-fa99eb?style=for-the-badge&labelColor=313f53)](LICENSE)
+[![Version – 0.9.28](https://img.shields.io/badge/version-v0.9.28-0041cc?style=for-the-badge&labelColor=313f53)](#build)
+[![Platform – Windows 11 x64](https://img.shields.io/badge/platform-Windows%2011%20x64-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
+[![License – MIT](https://img.shields.io/badge/license-MIT-ff51a6?style=for-the-badge&labelColor=313f53)](LICENSE)
 
 **[English](README.md)** | [简体中文](docs/readme/README_zh-Hans.md) | [繁體中文](docs/readme/README_zh-Hant.md)
 
 </div>
 
 > [!NOTE]
-> **Special thanks** to Eason Zhong for testing and feedback, and to Likely7 for [Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo).
+> **Special thanks** to Eason Zhong for testing and feedback.
+>
+> - **Video processing** — Likely7 ([Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)), Daniil Sokolyuk ([video2dlssnr](https://github.com/DaniilSokolyuk/video2dlssnr/tree/v1.4.1)), gdd00 / LumeCraft Labs ([NGU-ce](https://github.com/LumeCraft-Labs/NGU-ce))
+> - **Rendering and frame generation** — ShortFuse and RankFTW (DLSS NR), Xchen991 ([RTX30-Broadcast-FrameGen](https://github.com/Xchen991/RTX30-Broadcast-FrameGen))
+> - **Codecs and optical flow** — FFmpeg, VideoLAN, OpenCV, [DIS and DeepFlow researchers](THIRD_PARTY_NOTICES.md#special-thanks)
 
 ## ✨ Highlights
 

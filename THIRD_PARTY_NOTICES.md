@@ -6,8 +6,15 @@ The source repository contains the integration code and selected license texts. 
 
 ## Special thanks
 
-- Eason Zhong — Key testing and feedback.
+- Daniil Sokolyuk — [video2dlssnr](https://github.com/DaniilSokolyuk/video2dlssnr/tree/v1.4.1)
+- Eason Zhong — Testing and feedback
+- gdd00 / LumeCraft Labs — [NGU-ce](https://github.com/LumeCraft-Labs/NGU-ce)
 - Likely7 — [Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo)
+- OpenCV · FFmpeg · VideoLAN — Optical flow presets, decoding, and recording
+- Philippe Weinzaepfel, Jérôme Revaud, Zaid Harchaoui, and Cordelia Schmid — DeepFlow
+- ShortFuse and RankFTW — DLSS NR runtime builds ([openNR](https://github.com/clshortfuse/openNR) and [RHI](https://github.com/RankFTW/rhi-repo/releases/tag/dlssnr-310.9.16))
+- Till Kroeger, Radu Timofte, Dengxin Dai, and Luc Van Gool — [Dense Inverse Search (DIS)](https://github.com/tikroeger/OF_DIS)
+- Xchen991 — [RTX30-Broadcast-FrameGen](https://github.com/Xchen991/RTX30-Broadcast-FrameGen)
 
 ## PlayStation LAN streaming
 
