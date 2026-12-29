@@ -10,7 +10,7 @@
 [![Platform – Windows 10 or 11 (x64)](https://img.shields.io/badge/platform-Windows%2010%20or%2011%20%28x64%29-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
 [![License – MIT](https://img.shields.io/badge/license-MIT-ff51a6?style=for-the-badge&labelColor=313f53)](LICENSE)
 
-**[English](README.md)** | [简体中文](docs/readme/README_zh-Hans.md) | [繁體中文](docs/readme/README_zh-Hant.md)
+**[English](README.md)** | [Español](docs/readme/README_es.md) | [日本語](docs/readme/README_ja.md) | [简体中文](docs/readme/README_zh-Hans.md) | [繁體中文](docs/readme/README_zh-Hant.md)
 
 </div>
 
@@ -44,9 +44,26 @@
 
 ## 💻 System requirements
 
-- Windows 10 or 11 (x64) and a Direct3D 12 GPU. Halcyon MEMC requires Shader Model 6.2.
+- Windows 10 or 11 (x64) and a GPU that supports Direct3D 12 and Shader Model 6.2.
 - To capture HDMI, connect a capture card. To stream from a console, turn on your PS4 or PS5, enable Remote Play, and connect it to the same network as your PC.
-- GPU features depend on the selected adapter, driver, and installed runtime libraries. The display’s refresh rate limits how many frames you can see.
+
+## 🖥️ GPU compatibility
+
+| Feature | NVIDIA | AMD | Intel |
+| :--- | :---: | :---: | :---: |
+| Halcyon MEMC | ✅ | ✅ | ✅ |
+| NVIDIA VFG | RTX 30+ | ❌ | ❌ |
+| Intel XeSS-FG | ✅ | ✅ | ✅ |
+| DLSS NR Neural Rendering | RTX 20+ | ❌ | ❌ |
+| RTX Video Super Resolution / RTX HDR | RTX 20+ | ❌ | ❌ |
+| FSR 1 / NIS / NGU | ✅ | ✅ | ✅ |
+| Auto White Balance / HUD Protection | ✅ | ✅ | ✅ |
+| NVOFA Optical Flow | GTX 16+ | ❌ | ❌ |
+| FidelityFX / DIS Optical Flow | ✅ | ✅ | ✅ |
+| NVIDIA Reflex | GTX 900+ | ❌ | ❌ |
+| Hardware Codecs | NVENC | VCN | QSV |
+
+> Available features and frame generation multipliers depend on the selected GPU, driver, and installed runtime libraries. The display’s refresh rate limits how many frames you can see.
 
 ## 📦 Getting started
 
@@ -89,7 +106,7 @@ HDR footage is converted to BT.709 SDR for recording. If a session ends unexpect
 
 ## 🌐 Languages
 
-Use the language menu next to **Settings** to switch between English, Simplified Chinese, Traditional Chinese, French, German, Italian, Japanese, Korean, Brazilian Portuguese, and Latin American Spanish.
+Use the language menu next to **Settings** to switch between German, English, Spanish (Latin America), French, Italian, Japanese, Korean, Portuguese (Brazil), Simplified Chinese, and Traditional Chinese.
 
 ## 💾 Settings and files
 

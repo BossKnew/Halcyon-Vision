@@ -10,7 +10,7 @@
 [![平台 – Windows 10 或 11（x64）](https://img.shields.io/badge/platform-Windows%2010%20or%2011%20%28x64%29-814dbc?style=for-the-badge&labelColor=313f53)](#requirements)
 [![授權條款 – MIT](https://img.shields.io/badge/license-MIT-ff51a6?style=for-the-badge&labelColor=313f53)](../../LICENSE)
 
-[English](../../README.md) | [简体中文](README_zh-Hans.md) | **[繁體中文](README_zh-Hant.md)**
+[English](../../README.md) | [Español](README_es.md) | [日本語](README_ja.md) | [简体中文](README_zh-Hans.md) | **[繁體中文](README_zh-Hant.md)**
 
 </div>
 
@@ -44,9 +44,26 @@
 
 ## 💻 系統需求
 
-- Windows 10 或 11（x64）及支援 Direct3D 12 的顯示卡。Halcyon MEMC 需要 Shader Model 6.2。
+- Windows 10 或 11（x64）及支援 Direct3D 12 和 Shader Model 6.2 的顯示卡。
 - 擷取 HDMI 訊號需要擷取卡。使用 PS 串流時，電腦和主機須連上同一個區域網路，PS4 或 PS5 須已開機並啟用遙控遊玩。
-- 可用的畫質功能取決於所選的顯示卡、驅動程式和執行階段元件。螢幕更新率也會限制每秒能顯示的影格數。
+
+## 🖥️ 顯示卡相容性
+
+| 功能 | NVIDIA | AMD | Intel |
+| :--- | :---: | :---: | :---: |
+| Halcyon MEMC | ✅ | ✅ | ✅ |
+| NVIDIA VFG | RTX 30+ | ❌ | ❌ |
+| Intel XeSS-FG | ✅ | ✅ | ✅ |
+| DLSS NR 神經渲染 | RTX 20+ | ❌ | ❌ |
+| RTX 影片超解析度 / RTX HDR | RTX 20+ | ❌ | ❌ |
+| FSR 1 / NIS / NGU | ✅ | ✅ | ✅ |
+| 自動白平衡 / HUD 保護 | ✅ | ✅ | ✅ |
+| NVOFA 光流 | GTX 16+ | ❌ | ❌ |
+| FidelityFX / DIS 光流 | ✅ | ✅ | ✅ |
+| NVIDIA Reflex | GTX 900+ | ❌ | ❌ |
+| 硬體編解碼器 | NVENC | VCN | QSV |
+
+> 可用功能和補幀倍率取決於所選的顯示卡、驅動程式和執行階段元件。螢幕更新率也會限制每秒能顯示的影格數。
 
 ## 📦 快速上手
 
@@ -89,7 +106,7 @@ Halcyon 會為目前的 Windows 使用者儲存一台主機的配對資料，透
 
 ## 🌐 介面語言
 
-透過「設定」旁的語言選單，可切換英文、簡體中文、繁體中文、法文、德文、義大利文、日文、韓文、葡萄牙文（巴西）和西班牙文（拉丁美洲）。
+透過「設定」旁的語言選單，可切換德文、英文、西班牙文（拉丁美洲）、法文、義大利文、日文、韓文、葡萄牙文（巴西）、簡體中文和繁體中文。
 
 ## 💾 設定與檔案
 
